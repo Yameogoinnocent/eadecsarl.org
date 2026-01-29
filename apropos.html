@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - EADEC | Fourniture de Matériels et Équipements</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, rgba(30, 81, 40, 0.95), rgba(78, 159, 61, 0.95)),
+                        url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1600') center/cover;
+            padding: 150px 20px 80px;
+            color: white;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            opacity: 0.9;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .mission-card, .vision-card {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px var(--shadow);
+        }
+
+        .mission-card h3, .vision-card h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow);
+            margin: 40px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .info-item {
+            padding: 20px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 15px;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .info-item h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .info-item p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .team-section {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            padding: 80px 20px;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .resource-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow);
+        }
+
+        .resource-card h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .resource-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .resource-list li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #555;
+        }
+
+        .resource-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .mission-vision,
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-circle">E</div>
+                <div class="logo-text">EADEC</div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html" class="active">À Propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>À Propos de EADEC</h1>
+        <p>Une Autre Vision du Développement!</p>
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a> / <span>À Propos</span>
+        </div>
+    </section>
+
+    <!-- Company Info -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Qui Sommes-Nous ?</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content fade-in">
+                    <h3>Notre Histoire</h3>
+                    <p>
+                        <strong>EADEC</strong> (Entreprise d'Assistance en Développement d'Entreprise et Communautaire) 
+                        est une société implantée à Koudougou avec une représentation à Ouagadougou, spécialisée dans 
+                        les domaines de Fournitures et Équipements.
+                    </p>
+                    <p>
+                        Animée par des professionnels expérimentés, nous disposons d'un large réseau de fournisseurs 
+                        et de partenaires variés et volontaires pour accompagner nos clients dans leurs offres de prestation.
+                    </p>
+                    <p>
+                        Nous bénéficions d'un réseau de financiers avertis et ouverts au contexte innovant des affaires, 
+                        offrant des services dans le domaine des Fournitures et Équipements pour répondre aux attentes 
+                        de nos clients.
+                    </p>
+                </div>
+                <div class="about-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800" alt="Équipe professionnelle">
+                </div>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card fade-up">
+                    <h3>🎯 Notre Mission</h3>
+                    <p>
+                        Fournir des équipements et matériels de haute qualité à nos clients tout en maintenant 
+                        des standards d'excellence dans le service. Nous nous engageons à accompagner le développement 
+                        des entreprises et des communautés à travers des solutions adaptées et innovantes.
+                    </p>
+                </div>
+                <div class="vision-card fade-up">
+                    <h3>👁️ Notre Vision</h3>
+                    <p>
+                        Devenir le partenaire de référence en matière de fourniture d'équipements au Burkina Faso 
+                        et dans la sous-région, reconnu pour notre innovation, notre qualité de service et notre 
+                        engagement envers le développement durable.
+                    </p>
+                </div>
+            </div>
+
+            <div class="info-box fade-up">
+                <h3 style="color: var(--primary); font-size: 2rem; margin-bottom: 30px;">Informations Légales</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h4>Raison Sociale</h4>
+                        <p>EADEC - Entreprise d'Assistance en Développement d'Entreprise et Communautaire</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Siège Social</h4>
+                        <p>Koudougou, Burkina Faso</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Agence</h4>
+                        <p>Ouagadougou, Quartier Dagmoen, Secteur 24, Lot 01, Parcelle 00</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Immatriculation</h4>
+                        <p>N°RCCM : BF-KDG-01-2024-M-00656<br>N° IFU : 00091472E</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Compte Bancaire</h4>
+                        <p>N° SGBF : 21950400501-37</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Gérant</h4>
+                        <p>T. Dieudonné YAMEOGO<br>YAMEOGO Touwendsida Dieudonné</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Valeurs</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">Les principes qui guident notre action au quotidien</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card fade-up">
+                    <div class="value-icon">🏛️</div>
+                    <h3>Respect des Valeurs Historiques</h3>
+                    <p>Nous respectons les valeurs historiques qui fondent notre engagement</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="value-icon">🤝</div>
+                    <h3>Capital Humain</h3>
+                    <p>Les hommes et les femmes, facteur-clé de réussite de la société</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="value-icon">💪</div>
+                    <h3>Sens de l'Engagement</h3>
+                    <p>Engagement total dans chaque mission que nous entreprenons</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="value-icon">😊</div>
+                    <h3>Proximité et Satisfaction</h3>
+                    <p>La proximité et la satisfaction de nos clients au cœur de nos préoccupations</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="value-icon">⭐</div>
+                    <h3>Exigence de la Qualité</h3>
+                    <p>Qualité irréprochable dans tous nos services et produits</p>
+                </div>
+                <div class="value-card fade-up">
+                    <div class="value-icon">💡</div>
+                    <h3>Innovation</h3>
+                    <p>L'innovation fait partie intégrante de notre évolution constante</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Moyens</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-card fade-up">
+                    <h3>👥 Moyens Humains</h3>
+                    <p>
+                        Dans la réalisation de ses objectifs, EADEC dispose d'une équipe qualifiée avec la possibilité 
+                        de mobiliser des compétences diversifiées pour répondre éventuellement à des services attendus 
+                        par ses clients, de toutes tailles et de tous secteurs.
+                    </p>
+                    <p style="margin-top: 20px;">
+                        Nos collaborateurs et associés incarnent le dynamisme et la réussite par leur engagement auprès 
+                        de leurs clients et leur souci permanent de garantir l'excellence des prestations qu'ils assurent.
+                    </p>
+                </div>
+
+                <div class="resource-card fade-up">
+                    <h3>🔧 Moyens Matériels</h3>
+                    <p>Afin de mener à bien les missions qui lui sont confiées, EADEC s'est doté d'un ensemble de matériel technique :</p>
+                    <ul class="resource-list">
+                        <li>Un véhicule de livraison de type fourgonnette</li>
+                        <li>Un véhicule pour les commerciaux</li>
+                        <li>Un magasin de stockage</li>
+                        <li>Une salle de formation climatisée (capacité 16 personnes)</li>
+                        <li>Deux (02) vidéos projecteurs dont un chargeable</li>
+                        <li>Deux (02) ordinateurs de bureaux de marque Dell</li>
+                        <li>Trois (03) ordinateurs portables</li>
+                        <li>Une (01) imprimante Canon C5235I</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="fade-in">Travaillons Ensemble</h2>
+                <p class="fade-in">Découvrez comment EADEC peut vous aider à atteindre vos objectifs</p>
+                <div class="cta-buttons fade-in">
+                    <a href="contact.html" class="btn btn-light">Contactez-Nous</a>
+                    <a href="services.html" class="btn btn-outline-light">Nos Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-circle">E</div>
+                        <div class="logo-text">EADEC</div>
+                    </div>
+                    <p>Une Autre Vision du Développement!</p>
+                    <div class="social-links">
+                        <a href="#"><span>📧</span></a>
+                        <a href="#"><span>📞</span></a>
+                        <a href="#"><span>📍</span></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="apropos.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="experiences.html">Expériences</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li><a href="services.html#bureau">Matériels de Bureau</a></li>
+                        <li><a href="services.html#informatique">Matériels Informatiques</a></li>
+                        <li><a href="services.html#agricole">Matériels Agricoles</a></li>
+                        <li><a href="services.html#scolaire">Fournitures Scolaires</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li>📍 Ouagadougou, Burkina Faso</li>
+                        <li>📞 +226 70 02 38 75</li>
+                        <li>📧 eadec88@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EADEC. Tous droits réservés.</p>
+                <p class="footer-legal">N°RCCM : BF-KDG-01-2024-M-00656 | N° IFU : 00091472E</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
